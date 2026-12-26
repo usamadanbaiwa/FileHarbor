@@ -19,7 +19,8 @@ Each application must work after its folder is extracted by itself. Do not impor
 - [PHP contribution guide](php/CONTRIBUTING.md)
 - [Node.js contribution guide](node/CONTRIBUTING.md)
 
-Install only the runtime needed for the part you are changing. Root CI verifies each application separately.
+Install only the runtime needed for the part you are changing. 
+Root CI verifies each application separately.
 
 ## Propose a change
 
